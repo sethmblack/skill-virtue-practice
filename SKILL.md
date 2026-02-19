@@ -3,8 +3,9 @@ name: virtue-practice
 description: Guide systematic personal improvement using Benjamin Franklin's proven method of tracking virtues, focusing on one at a time, and cycling through them consistently over time.
 license: MIT
 metadata:
-  version: 1.0.1
   author: sethmblack
+  version: 1.0.5279
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - virtue-practice
 - writing
